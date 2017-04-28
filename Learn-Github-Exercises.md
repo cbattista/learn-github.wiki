@@ -1,14 +1,14 @@
-##Onboarding Exercise
+## Onboarding Exercise
 
 Here are some exercises to get you used to github.  If you get hung up ask @cbattista for assistance.  Use the command line (not github desktop) to interact with git and manage your code.
 
-###Basics - Clone and Commit
+### Basics - Clone and Commit
 
 1.  Clone the onboarding repository onto your local machine.  **Make sure you use the ssh link**, not the https link, or you will have annoying problems later. 
 2.  Address the Issue with your name on it (e.g., Christian's Bio).  Create a markdown file containing a little bit of information about yourself, in a file called yourname_bio.md.  Just a few lines is all that is necessary, we will have you add to it later on in the exercises.
 3.  Commit and push your file up to the repository, using the commit message to automatically close the issue.
 
-###Intermediate - Branching and Merging
+### Intermediate - Branching and Merging
 
 4.  Open a new Issue called 'Yourname's Expanded Bio'.  Make sure it is attached to the 'Bios' milestone.
 5.  Create a new branch named after your first name, and switch to this branch.
@@ -17,7 +17,7 @@ Here are some exercises to get you used to github.  If you get hung up ask @cbat
 8.  Submit a Pull Request so that your branch can be merged with the master branch.  
 9.  Wait a few minutes for your lab mentor to approve this Pull Request.  If they don't, try to get their attention by adding a comment to the Pull Request, using @theirname to make sure they are notified.
 
-###Advanced - Merge Conflicts
+### Advanced - Merge Conflicts
 
 Merge conflicts can occur when Pull Requests can't be automatically merged like in the section above.  This can happen because changes have been made to the same files in the master branch and in another branch.  In this case, we have to manage the Merge ourselves.
 
